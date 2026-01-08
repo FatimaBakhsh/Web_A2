@@ -1,0 +1,391 @@
+/* GOOGLE FONT IMPORT */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Lato:wght@400;700&display=swap');
+
+/* VARIABLES & GLOBAL STYLES */
+:root {
+    /* New "Green Energy" color palette */
+    --bs-primary: #00695C; /* A deep, professional green */
+    --bs-secondary: #5a5a5a; 
+    --bs-dark: #212529;
+    --bs-light: #FDFBF6; /* A soft, creamy off-white */
+    
+    /* New Font Theme */
+    --bs-body-font-family: 'Lato', 'Helvetica Neue', Arial, sans-serif;
+    --heading-font-family: 'Merriweather', Georgia, serif;
+    --bs-body-color: #444;
+}
+
+body {
+    font-family: var(--bs-body-font-family);
+    line-height: 1.6;
+    background-color: var(--bs-light); /* Apply light cream bg */
+    color: var(--bs-body-color);
+}
+
+h1, h2, h3, h4, h5, h6, .display-4, .display-5, .fw-bold {
+    font-family: var(--heading-font-family);
+    font-weight: 700 !important;
+    color: var(--bs-dark);
+}
+
+.lead {
+    font-weight: 400;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px; /* Pill-shaped buttons */
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+    background-color: #004D40; /* A darker green */
+    border-color: #004D40;
+    transform: translateY(-2px);
+}
+
+.btn-outline-secondary {
+    color: var(--bs-secondary);
+    border-color: var(--bs-secondary);
+}
+.btn-outline-secondary:hover {
+    background-color: var(--bs-secondary);
+    color: #fff;
+    transform: translateY(-2px);
+}
+.text-primary {
+    color: var(--bs-primary) !important;
+}
+
+/* NAVBAR */
+.navbar-v2 {
+    /* Uses standard bg-white, but adds a border */
+    border-bottom: 3px solid var(--bs-primary);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.navbar-v2 .nav-link {
+    font-family: var(--bs-body-font-family);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: #555;
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar-v2 .nav-link:hover,
+.navbar-v2 .nav-link.active {
+    color: var(--bs-primary) !important;
+}
+
+/* HERO SECTION */
+.hero-section {
+    background-color: #fff; /* White bg to contrast with cream body */
+    border-bottom: 1px solid #eee;
+}
+.hero-section .hero-img {
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* "WHY CHOOSE US" CARDS */
+.card-v2 {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-v2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 105, 92, 0.1); /* Green shadow */
+}
+
+.card-v2 .icon-v2 {
+    font-size: 3rem;
+    color: var(--bs-primary);
+}
+
+/* SLIDER SECTION */
+.slider-section {
+    background-color: var(--bs-dark);
+    color: #f1f1f1;
+}
+
+.slider-section h2, .slider-section .lead {
+    color: #fff;
+}
+
+.carousel-v2 .carousel-item {
+    height: 500px; /* Fixed height for slides */
+}
+
+.carousel-v2 .carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    filter: brightness(0.6); /* Darker overlay for text */
+}
+
+.carousel-v2 .carousel-caption {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 0.5rem;
+    bottom: 15%;
+}
+
+/* FOOTER */
+.footer-v2 {
+    background-color: #2a2a2a; /* A slightly softer dark */
+    color: #aaa;
+}
+
+.footer-v2 h6 {
+    color: #fff;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-v2 p {
+    color: #aaa;
+}
+
+.footer-v2 a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-v2 a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-v2 .social-links a {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.footer-v2 .social-links a:hover {
+    background-color: var(--bs-primary);
+    color: #fff;
+}
+
+.footer-v2 .copyright {
+    color: #888;
+    border-top: 1px solid #444;
+}
+
+.footer-v2 .copyright a {
+    color: #fff;
+    text-decoration: none;
+}
+.footer-v2 .copyright a:hover {
+    text-decoration: underline;
+}
+
+/* NEW STYLES FOR ABOUT.HTML */
+
+/* ABOUT PAGE HERO */
+.page-hero-section {
+    /* Using an asset from V1 as a BG image */
+    background-image: url('https://images.unsplash.com/photo-1709715357520-5e1047a2b691?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGVhbSUyMG1lZXRpbmd8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Creates a simple parallax effect */
+    position: relative;
+    padding: 8rem 0;
+    color: #fff;
+}
+
+/* Dark overlay */
+.page-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); 
+}
+
+/* Bring text content above the overlay */
+.page-hero-section .container {
+    position: relative; 
+    z-index: 1;
+}
+
+.page-hero-section h1, .page-hero-section .lead {
+    color: #fff;
+}
+
+/* STATS SECTION */
+.stats-section h1 {
+    font-size: 4.5rem;
+    color: #fff;
+}
+
+.stats-section h5 {
+    font-family: var(--bs-body-font-family); /* Use Lato */
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* TEAM CARDS */
+.team-card {
+    text-align: center;
+    background-color: #fff; /* White card on cream bg */
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 105, 92, 0.1); /* Green shadow */
+}
+
+.team-card .team-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: top; /* Respects V1 user request */
+    border-radius: 50%; /* Make it a circle */
+    margin: 0 auto 1.5rem auto;
+    border: 5px solid var(--bs-light); /* Frame */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.team-card p {
+    color: var(--bs-primary);
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* NEW STYLES FOR GALLERY.HTML */
+
+.gallery-card-v2 {
+    position: relative;
+    height: 250px; /* Fixed height for all cards */
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    overflow: hidden; /* Important for image zoom */
+    cursor: pointer;
+}
+
+.gallery-card-v2 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-card-v2 .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    
+    /* Gradient: fades from black at bottom to transparent */
+    background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+    
+    transition: background-color 0.3s ease;
+}
+
+.gallery-card-v2 .overlay h6 {
+    font-family: var(--bs-body-font-family); /* Use Lato for card titles */
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #fff;
+    margin: 0;
+}
+
+/* Hover Effect */
+.gallery-card-v2:hover img {
+    transform: scale(1.05); /* Zoom in */
+}
+
+.gallery-card-v2:hover .overlay {
+    background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.1) 100%);
+}
+
+/* NEW STYLES FOR CONTACT.HTML */
+
+/* MAP CONTAINER */
+.map-container-v2 {
+    border-radius: 0.5rem;
+    overflow: hidden; /* Clips the map to the rounded corners */
+    height: 450px;
+}
+
+.google-map-v2 {
+    border: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* CONTACT FORM */
+.form-label {
+    font-weight: 700;
+}
+
+.form-control-v2 {
+    /* New styling for form inputs */
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem; /* Soft rounded edges */
+    background-color: #fff; /* White input on cream bg */
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control-v2:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(0, 105, 92, 0.25); /* Green focus ring */
+    background-color: #fff;
+    color: #000;
+}
+
+/* CONTACT DETAILS */
+.contact-details-v2 {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    height: 100%; /* Match height of form column */
+}
+
+.contact-details-v2 .d-flex {
+    align-items: flex-start; /* Align icon with first line of text */
+}
+
+.contact-details-v2 h5 {
+    font-size: 1.1rem;
+    font-family: var(--bs-body-font-family); /* Use Lato */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
